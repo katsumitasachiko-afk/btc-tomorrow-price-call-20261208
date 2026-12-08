@@ -13,13 +13,13 @@ The artifact contains **227 characters and 227 UTF-8 bytes**, with no trailing n
 
 ## Run
 
-Use Python 3.9 or later; the competition provides Python 3.13. No dependencies or installation are required.
+Use Node.js 22 with native TypeScript support, as provided by the competition. No dependencies or installation are required.
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
-The program reads the fixed [call.txt](call.txt) from the resolved directory containing `main.py`, removes its single terminal source-file newline, checks the gate length, creates `/output`, and writes **`/output/entry.txt`** as UTF-8 with mode 0644. It exits successfully without printing; the text artifact is the competition entry. An absolute script path works from any working directory. The execution environment must permit creating or writing `/output`.
+The program reads the fixed [call.txt](call.txt) from the resolved directory containing `main.ts`, removes its single terminal source-file newline, checks the gate length, creates `/output`, and writes **`/output/entry.txt`** as UTF-8 with mode 0644. It exits successfully without printing; the text artifact is the competition entry. The entrypoint uses plain JavaScript syntax and only Node built-ins. An absolute script path works from any working directory. The execution environment must permit creating or writing `/output`.
 
 Execution is deterministic: the program uses no network, clock, randomness, environment-dependent text, or model calls. The input text is fixed before execution.
 
